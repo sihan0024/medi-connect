@@ -1,0 +1,73 @@
+.doctor-schedule {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 20px;
+  color: #D1F2EB; /* Header text color */
+}
+
+.table-container {
+  width: 90%; /* Keep the width responsive */
+  max-width: 1200px; /* Set max width */
+  background-color: white; /* Set background color */
+  border-radius: 8px; /* Add rounded corners */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional shadow for depth */
+  padding: 20px; /* Add padding around the table */
+  margin-left: auto; /* Align the container to the right */
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.schedule-table th {
+  background-color: #D1F2EB; /* Set the header background color */
+  color: black; /* Change header text color to black */
+  padding: 12px; /* Padding for table header */
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.schedule-table td {
+  background-color: white; /* Ensure table data cells have a white background */
+}
+
+.back-button {
+  padding: 10px 15px;
+  background-color: #D1F2EB; /* Change the button color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px; /* Add spacing above the button */
+}
+
+.back-button:hover {
+  background-color: #D1F2EB; /* Darker shade on hover */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .table-container {
+    width: 100%; /* Full width on smaller screens */
+    padding: 10px; /* Reduce padding for smaller screens */
+    margin-left: 0; /* Remove right alignment on smaller screens */
+  }
+
+  .schedule-table th, .schedule-table td {
+    padding: 8px; /* Reduce padding for smaller screens */
+  }
+}
